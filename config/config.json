@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "root",
+    "password": "nashe2007",
+    "database": "chevronLeafTobacco",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "root",
+    "password": null,
+    "database": "database_test",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "us4q0vw1ptlbcmik",
+    "password": "v8yLIpEF20BGF6FRKwiP",
+    "database": "bim69rbh6jzannx1wvel",
+    "host": "bim69rbh6jzannx1wvel-mysql.services.clever-cloud.com",
+    "dialect": "mysql"
+  }
+}
